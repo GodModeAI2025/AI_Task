@@ -63,7 +63,7 @@ Die Browserbeschriftung ist Deutsch. Sprache und Ton deiner Antworten können du
 
 [Quellenanalyse](docs/SOURCES.md) dokumentiert die exakt gelesenen Commit-Stände. [Abnahme](docs/VALIDATION.md) hält die lokalen Nachweise und verbleibenden Grenzen fest.
 
-Apache License 2.0. Siehe [LICENSE](LICENSE), [NOTICE](NOTICE) und [Drittanbieterhinweise](THIRD_PARTY_NOTICES.md).
+Privates Forschungs- und Schulungsprojekt. Für die eigenen Beiträge gilt die MIT-Lizenz. Siehe [LICENSE](LICENSE), [NOTICE](NOTICE) und [Drittanbieterhinweise](THIRD_PARTY_NOTICES.md).
 
 ## Ziele & Wirkung mit OKR
 
