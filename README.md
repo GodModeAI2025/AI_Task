@@ -70,3 +70,15 @@ Privates Forschungs- und Schulungsprojekt. Für die eigenen Beiträge gilt die M
 „Lege für dieses Quartal ein Ziel für verlässliches Onboarding an. Die Erfolgsquote soll von 40 auf 80 Prozent steigen.“ Der Agent klärt Messmethode, Verantwortlichen und Zeitraum. Messungen brauchen Quelle und Belegstelle. Erledigte Aufgaben erhöhen den OKR-Fortschritt nicht automatisch.
 
 Die [Demo](https://godmodeai2025.github.io/AI_Task/demo.html#okr) zeigt ein zusammenhängendes synthetisches Projekt: drei KRs mit Messverlauf und 46,7 % Fortschritt, ein ambitioniertes Lernziel mit Messlücke und einen abgeschlossenen Pilot mit binärem Ergebnis und Abschlussreview. Fehlende Werte bleiben unbekannt. Alte Räume werden über die nächste bestätigte Änderung migriert; ihre bisherigen Versionsstände bleiben erhalten. [OKR-Vertrag und Berechnungen](ai-task/references/okr.md) · [Umsetzungsplan](docs/OKR-PLAN.md).
+
+## Nutzung und Haftung
+
+Mit der Veröffentlichung meiner Beiträge übernehme ich **keine Garantie** für Fehlerfreiheit, Sicherheit oder Eignung für einen bestimmten Zweck. Ich verpflichte mich damit auch nicht zu Support, Wartung oder Updates.
+
+Bei **leichter Fahrlässigkeit** hafte ich nur für die Verletzung wesentlicher Vertragspflichten. Wesentlich sind Pflichten, die eine ordnungsgemäße Durchführung des Vertrags erst ermöglichen und auf deren Einhaltung die andere Vertragspartei regelmäßig vertrauen darf. Der Ersatz ist dann auf den bei Vertragsschluss vorhersehbaren, vertragstypischen Schaden begrenzt.
+
+Diese Grenzen gelten **nicht** bei Vorsatz, grober Fahrlässigkeit, Schäden aus der Verletzung von Leben, Körper oder Gesundheit, arglistig verschwiegenen Mängeln oder im Umfang einer übernommenen Garantie. Dieselben Regeln gelten für das Verhalten meiner gesetzlichen Vertreter und Erfüllungsgehilfen.
+
+Zwingende gesetzliche Ansprüche, insbesondere aus der Produkthaftung, bleiben unberührt. Diese Hinweise ändern keine Lizenz und erweitern meine Haftung nicht.
+
+[Impressum](https://godmodeai2025.github.io/MarkZimmermann/#haftung)
